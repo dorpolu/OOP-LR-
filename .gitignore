@@ -1,0 +1,45 @@
+Исполняемые файлы
+*.exe
+*.out
+*.app
+Объектные файлы
+*.o
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.res
+Файлы для Visual Studio
+*.vcxproj
+.vcxproj.filters
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.user
+Папки сборки
+Debug/
+Release/
+x64/
+x86/
+build/
+bin/
+obj/
+.vs/
+Системные файлы
+.DS_Store
+Thumbs.db
+Временные файлы
+*.tmp
+*.temp
+*.log
+*.tlog
+Другие
+*.cache
+*.ilk
+*.log
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.db
