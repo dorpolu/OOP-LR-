@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\lroop\\lr3\\lr3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\winFunc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\winFunc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\symbol.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\symbol.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\LineManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\LineManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\winFunc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\winFunc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\symbol.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\symbol.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\Explosion.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\Explosion.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\Figure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\Figure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\app_manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\app_manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\app_manager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\app_manager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\Explosion.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\Explosion.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\Line.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\Line.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\Line.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\Line.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|D:\\lroop\\lr3\\lr3\\lr3\\lr3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0263B330-0C45-40F3-BE77-8D8EBD8A79DD}|lr3\\lr3.vcxproj|solutionrelative:lr3\\lr3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Explosion.h",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\Explosion.h",
+              "RelativeDocumentMoniker": "lr3\\Explosion.h",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\Explosion.h",
+              "RelativeToolTip": "lr3\\Explosion.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-28T11:38:01.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "app_manager.cpp",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\app_manager.cpp",
+              "RelativeDocumentMoniker": "lr3\\app_manager.cpp",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\app_manager.cpp",
+              "RelativeToolTip": "lr3\\app_manager.cpp",
+              "ViewState": "AQIAAN0AAAAAAAAAAAAwwAABAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-28T11:33:17.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\main.cpp",
+              "RelativeDocumentMoniker": "lr3\\main.cpp",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\main.cpp",
+              "RelativeToolTip": "lr3\\main.cpp",
+              "ViewState": "AQIAABMAAAAAAAAAAAAwwDUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-28T11:33:28.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "app_manager.h",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\app_manager.h",
+              "RelativeDocumentMoniker": "lr3\\app_manager.h",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\app_manager.h",
+              "RelativeToolTip": "lr3\\app_manager.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACgAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-28T11:34:39.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "symbol.cpp",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\symbol.cpp",
+              "RelativeDocumentMoniker": "lr3\\symbol.cpp",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\symbol.cpp",
+              "RelativeToolTip": "lr3\\symbol.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-28T11:34:02.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "winFunc.cpp",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\winFunc.cpp",
+              "RelativeDocumentMoniker": "lr3\\winFunc.cpp",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\winFunc.cpp",
+              "RelativeToolTip": "lr3\\winFunc.cpp",
+              "ViewState": "AQIAACwAAAAAAAAAAAAIwFEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-28T11:34:14.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LineManager.h",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\LineManager.h",
+              "RelativeDocumentMoniker": "lr3\\LineManager.h",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\LineManager.h",
+              "RelativeToolTip": "lr3\\LineManager.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-28T11:35:09.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "symbol.h",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\symbol.h",
+              "RelativeDocumentMoniker": "lr3\\symbol.h",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\symbol.h",
+              "RelativeToolTip": "lr3\\symbol.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-28T11:35:44.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "winFunc.h",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\winFunc.h",
+              "RelativeDocumentMoniker": "lr3\\winFunc.h",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\winFunc.h",
+              "RelativeToolTip": "lr3\\winFunc.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-28T11:36:02.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Explosion.cpp",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\Explosion.cpp",
+              "RelativeDocumentMoniker": "lr3\\Explosion.cpp",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\Explosion.cpp",
+              "RelativeToolTip": "lr3\\Explosion.cpp",
+              "ViewState": "AQIAACkAAAAAAAAAAAAmwFIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-28T11:38:37.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Line.cpp",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\Line.cpp",
+              "RelativeDocumentMoniker": "lr3\\Line.cpp",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\Line.cpp",
+              "RelativeToolTip": "lr3\\Line.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-28T11:33:47.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Line.h",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\Line.h",
+              "RelativeDocumentMoniker": "lr3\\Line.h",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\Line.h",
+              "RelativeToolTip": "lr3\\Line.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-28T11:35:25.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Figure.h",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\Figure.h",
+              "RelativeDocumentMoniker": "lr3\\Figure.h",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\Figure.h",
+              "RelativeToolTip": "lr3\\Figure.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-28T11:36:31.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "lr3.cpp",
+              "DocumentMoniker": "D:\\lroop\\lr3\\lr3\\lr3\\lr3.cpp",
+              "RelativeDocumentMoniker": "lr3\\lr3.cpp",
+              "ToolTip": "D:\\lroop\\lr3\\lr3\\lr3\\lr3.cpp",
+              "RelativeToolTip": "lr3\\lr3.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-28T11:29:20.003Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
